@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PB_Practica01.Datos\PB_Practica01.Datos.csproj" />
+    <ProjectReference Include="..\PB_Practica01.Negocios\PB_Practica01.Negocios.csproj" />
+  </ItemGroup>
+
+</Project>
